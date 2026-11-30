@@ -15,9 +15,10 @@ import { FunctionCallingModule } from './function-calling/function-calling.modul
 import { RagDbModule } from './rag-db/rag-db.module.js';
 import { McpClientModule } from './mcp-client/mcp-client.module.js';
 import { McpAgentModule } from './mcp-agent/mcp-agent.module.js';
+import { LanggraphModule } from './langgraph/langgraph.module.js';
 
 @Module({
-  imports: [PrismaModule, UserModule, PostModule, OrderModule, ModelsModule, PromptsModule, ChainsModule, AgentsModule, MemoryModule, RagModule, FunctionCallingModule, RagDbModule, McpClientModule, McpAgentModule],
+  imports: [PrismaModule, UserModule, PostModule, OrderModule, ModelsModule, PromptsModule, ChainsModule, AgentsModule, MemoryModule, RagModule, FunctionCallingModule, RagDbModule, McpClientModule, McpAgentModule, LanggraphModule],
   controllers: [AppController],
   providers: [AppService],
 })
